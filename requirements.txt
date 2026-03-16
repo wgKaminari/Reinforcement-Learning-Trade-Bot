@@ -1,0 +1,60 @@
+# ============================================================
+#  RL Trade Bot — Requirements
+#  Python 3.11 recommended
+#  GPU: NVIDIA RTX 3050, CUDA 12.1
+# ============================================================
+
+# ── Deep Learning (GPU) ─────────────────────────────────────
+# Install PyTorch SEPARATELY with the command below:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+torch>=2.2.0
+torchvision>=0.17.0
+
+# ── Reinforcement Learning ───────────────────────────────────
+stable-baselines3>=2.3.0
+sb3-contrib>=2.3.0          # TQC, RecurrentPPO
+gymnasium>=0.29.0
+shimmy>=1.3.0               # Gymnasium compatibility shim
+
+# ── Exchange & Trading ───────────────────────────────────────
+ccxt>=4.2.0                 # Binance API (Spot + Futures)
+python-binance>=1.0.19      # Backup Binance client
+
+# ── Data & Feature Engineering ──────────────────────────────
+pandas>=2.1.0
+numpy>=1.26.0
+pandas-ta>=0.3.14b      # 130+ technical indicators
+ta>=0.11.0                  # Backup TA library
+scipy>=1.12.0
+scikit-learn>=1.4.0
+
+# ── Database ────────────────────────────────────────────────
+psycopg2-binary>=2.9.9      # PostgreSQL driver
+SQLAlchemy>=2.0.0
+redis>=5.0.0
+
+# ── Configuration & Utilities ───────────────────────────────
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+loguru>=0.7.2               # Better logging than stdlib
+
+# ── Hyperparameter Optimization ─────────────────────────────
+optuna>=3.5.0
+optuna-dashboard>=0.15.0
+
+# ── Monitoring & Visualization ──────────────────────────────
+streamlit>=1.31.0
+tensorboard>=2.15.0
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# ── Alerts ──────────────────────────────────────────────────
+python-telegram-bot>=20.7
+
+# ── Testing ─────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# ── Dev Tools ───────────────────────────────────────────────
+ipykernel>=6.29.0           # Jupyter notebooks
+tqdm>=4.66.0                # Progress bars

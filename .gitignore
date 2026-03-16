@@ -1,0 +1,76 @@
+# ============================================================
+#  RL Trade Bot — .gitignore
+# ============================================================
+
+config/secrets.yaml
+*.env
+.env*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Models (великі файли)
+models/checkpoints/
+models/final/
+*.pt
+*.pth
+*.pkl
+*.zip
+
+# Logs
+logs/
+*.log
+
+# Data (зазвичай великі)
+data/raw/
+data/cache/
+*.parquet
+*.csv
+*.h5
+*.hdf5
+
+# Database
+*.db
+*.sqlite
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TensorBoard
+logs/tensorboard/
+
+# Optuna
+optuna_studies/
+*.db
+
+# Тимчасові файли
+tmp/
+temp/
+*.tmp
